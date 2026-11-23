@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-05",
+  "updated": "2026-11-23",
   "note": "Esercizi da palestra aggiunti dall'autore. L'app li legge all'apertura: basta pubblicare questo file su GitHub Pages.",
   "exercises": {
     "cable_crunch": {
@@ -116,7 +116,7 @@
         "Scendi lento fino a quasi stendere il braccio."
       ],
       "err": "Scendere troppo di colpo e perdere il controllo in basso.",
-      "adv": "Fai la discesa in 4 secondi: è la parte che costruisce di più il muscolo."
+      "adv": "Variante: discesa in 3–4 secondi per controllare meglio il fondo del movimento (il ritmo lento non fa crescere di più, ma aiuta la tecnica)."
     },
     "oh_tri": {
       "n": "Estensione tricipiti sopra la testa al cavo",

@@ -1,5 +1,13 @@
 # Registro delle modifiche
 
+## 2026-11-23 — Aggiornamento scientifico settimanale
+
+- **Nuova fonte (Metodo):** Enes et al. (2025), revisione sistematica e meta-analisi bayesiana di 14 studi sul ritmo delle ripetizioni: ripetizioni lente (1,7–4,5 s) e veloci (0,3–2 s) danno una crescita muscolare simile, con differenze trascurabili. DOI: [10.1519/JSC.0000000000005302](https://doi.org/10.1519/JSC.0000000000005302)
+- **Nuovo consiglio del giorno (TIPS):** «Il ritmo è libero», basato su Enes et al. (2025): scegli un ritmo controllato e comodo, conta di più rispettare il RIR indicato.
+- **Testi corretti:** la frase del giorno per l'ipertrofia «Controlla la discesa: è lì che lavora il muscolo» e il consiglio avanzato del curl alla panca Scott («la discesa in 4 secondi è la parte che costruisce di più il muscolo») esageravano l'effetto della discesa lenta; ora presentano il ritmo lento come aiuto alla tecnica, non come condizione per crescere (anche in `catalog.json`).
+- Cache del service worker portata a `scheda-viva-v19`.
+- Nessuna modifica alla struttura dei dati salvati.
+
 ## 2026-11-16 — Aggiornamento scientifico settimanale
 
 - **Nuova fonte (Metodo):** Cowley et al. (2026), revisione sistematica e meta-analisi a rete bayesiana: i metodi avanzati (drop set, cluster/rest redistribution, eccentriche rinforzate, flywheel ecc.) non danno adattamenti di forza, potenza o massa migliori dell'allenamento tradizionale in persone non allenate o moderatamente allenate. DOI: [10.1007/s40279-026-02428-1](https://doi.org/10.1007/s40279-026-02428-1)
