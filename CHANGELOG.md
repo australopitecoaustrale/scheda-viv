@@ -1,5 +1,14 @@
 # Registro delle modifiche
 
+## 2026-11-30 — Aggiornamento scientifico settimanale
+
+- **Nuova fonte (Metodo):** Wiedenmann et al. (2026), studio su 26 adulti tra i 33 e i 67 anni: in 6 sedute l'errore nella stima delle ripetizioni di riserva (RIR) cala fino a circa 2 ripetizioni, senza differenze legate all'età. DOI: [10.1186/s13102-026-01997-y](https://doi.org/10.1186/s13102-026-01997-y)
+- **Nuovo consiglio del giorno (TIPS):** «Il RIR si impara» — all'inizio la stima è imprecisa ma migliora in poche sedute; ogni tanto, sull'ultima serie di un esercizio sicuro, prosegui per verificare (basato su Wiedenmann et al. 2026). Rafforza la regolazione con RIR su cui si basa l'app.
+- **Nuove fonti (Metodo):** Plotkin et al. (2026), studio con risonanza magnetica in uomini allenati: ripetizioni parziali in allungamento e movimento completo danno crescita del quadricipite simile in 8 settimane. DOI: [10.1249/MSS.0000000000004183](https://doi.org/10.1249/MSS.0000000000004183) — McMahon et al. (2026), studio randomizzato su 45 persone: le parziali a muscolo lungo eguagliano il movimento completo e superano le parziali a muscolo corto. DOI: [10.1519/JSC.0000000000005561](https://doi.org/10.1519/JSC.0000000000005561)
+- **Nuovo consiglio del giorno (TIPS):** «Se accorci, tieni il fondo» — se dolore o mobilità limitano il movimento, conviene tenere la metà in cui il muscolo è allungato (basato su Plotkin et al. 2026 e McMahon et al. 2026).
+- Cache del service worker portata a `scheda-viva-v20`.
+- Nessuna modifica alla struttura dei dati salvati.
+
 ## 2026-11-23 — Aggiornamento scientifico settimanale
 
 - **Nuova fonte (Metodo):** Enes et al. (2025), revisione sistematica e meta-analisi bayesiana di 14 studi sul ritmo delle ripetizioni: ripetizioni lente (1,7–4,5 s) e veloci (0,3–2 s) danno una crescita muscolare simile, con differenze trascurabili. DOI: [10.1519/JSC.0000000000005302](https://doi.org/10.1519/JSC.0000000000005302)
