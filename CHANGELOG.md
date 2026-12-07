@@ -1,5 +1,14 @@
 # Registro delle modifiche
 
+## 2026-12-07 — Aggiornamento scientifico settimanale
+
+- **Nuovo esercizio (libreria):** «Curl su panca inclinata» (manubri, bicipiti), con animazione, passi e consiglio tecnico. Segnalato come impegnativo per la spalla, quindi escluso in automatico per chi ha indicato limiti alla spalla. Non entra da solo nelle schede già create: si sceglie con la sostituzione.
+- **Nuova fonte (Metodo):** Kobayashi, Maeo et al. (2026), studio con risonanza magnetica su 21 adulti (un braccio per esercizio, 12 settimane): il curl inclinato ha fatto crescere di più il bicipite (+22% contro +19%), la panca Scott brachiale e brachioradiale, con crescita totale dei flessori del gomito simile. DOI: [10.1080/02640414.2026.2741751](https://doi.org/10.1080/02640414.2026.2741751)
+- **Nuova fonte (Metodo):** Held et al. (2026), revisione ombrello di 17 meta-analisi (144 studi): l'allenamento combinato pesi + aerobica migliora la capacità aerobica senza ridurre forza, potenza e massa rispetto ai soli pesi; nella stessa seduta, i pesi prima tendono a favorire forza e massa. Conferma la scelta dell'app di mettere il cardio in fondo alla seduta. DOI: [10.1007/s40279-026-02401-y](https://doi.org/10.1007/s40279-026-02401-y)
+- **Nuovo consiglio del giorno (TIPS):** «Pesi e cardio vanno d'accordo» (basato su Held et al. 2026).
+- Cache del service worker portata a `scheda-viva-v21`.
+- Nessuna modifica alla struttura dei dati salvati.
+
 ## 2026-11-30 — Aggiornamento scientifico settimanale
 
 - **Nuova fonte (Metodo):** Wiedenmann et al. (2026), studio su 26 adulti tra i 33 e i 67 anni: in 6 sedute l'errore nella stima delle ripetizioni di riserva (RIR) cala fino a circa 2 ripetizioni, senza differenze legate all'età. DOI: [10.1186/s13102-026-01997-y](https://doi.org/10.1186/s13102-026-01997-y)
