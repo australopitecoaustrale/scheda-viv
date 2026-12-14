@@ -1,5 +1,13 @@
 # Registro delle modifiche
 
+## 2026-12-14 — Aggiornamento scientifico settimanale
+
+- **Nuova fonte (Metodo):** Remmert, Pelland, Robinson, Hinson, Zourdos (2026), revisione sistematica con meta-regressioni sul volume per seduta: più serie nella stessa seduta danno più ipertrofia e forza, ma con rendimenti decrescenti; il vantaggio di ulteriori serie non si rileva più oltre circa 11 serie «frazionarie» per muscolo (ipertrofia) e circa 2 serie dirette (forza). Gli autori invitano a interpretare le soglie con cautela. DOI: [10.1007/s40279-026-02590-6](https://doi.org/10.1007/s40279-026-02590-6)
+- **Nuovo consiglio del giorno (TIPS):** «Oltre 10 serie, meglio un giorno in più» — se vuoi più volume, distribuiscilo su più giorni invece di concentrarlo in una seduta (basato su Remmert et al. 2026).
+- Valutate e non adottate questa settimana: meta-analisi su prevenzione degli infortuni ai femorali nel calcio (certezza bassa/molto bassa) e su proteine vegetali contro siero di latte (solo 5 studi).
+- Cache del service worker portata a `scheda-viva-v22`.
+- Nessuna modifica alla struttura dei dati salvati.
+
 ## 2026-12-07 — Aggiornamento scientifico settimanale
 
 - **Nuovo esercizio (libreria):** «Curl su panca inclinata» (manubri, bicipiti), con animazione, passi e consiglio tecnico. Segnalato come impegnativo per la spalla, quindi escluso in automatico per chi ha indicato limiti alla spalla. Non entra da solo nelle schede già create: si sceglie con la sostituzione.
