@@ -1,5 +1,13 @@
 # Registro delle modifiche
 
+## 2026-12-21 — Aggiornamento scientifico settimanale
+
+- **Nuova fonte (Metodo):** Hammert, Yamada, Sallberg et al. (2026), studio randomizzato su 201 adulti non allenati (6 settimane di curl a un braccio fino al cedimento, 3 volte a settimana): con 8–12 ripetizioni il massimale è salito più che con 20–30 ripetizioni e più che con un solo test massimale; nessuna differenza su forza isometrica e presa. Gli autori concludono che la forza è specifica per carico e gesto e richiede esposizioni ripetute a carichi alti. Conferma le ripetizioni basse per l'obiettivo forza e i giorni pesanti della lente ondulata. DOI: [10.1249/MSS.0000000000004232](https://doi.org/10.1249/MSS.0000000000004232)
+- **Nuovo consiglio del giorno (TIPS):** «La forza vuole il carico» — se l'obiettivo è il massimale, non saltare i giorni pesanti (basato su Hammert et al. 2026).
+- Valutate e non adottate questa settimana: meta-analisi sul recupero tra le serie (Men et al. 2026, effetto sulla forza incerto, intervalli di confidenza ampi), meta-regressione su carico e crescita delle fibre (Varovic et al. 2026, solo 8 studi, risultati preliminari), meta-analisi sulla geometria dei fascicoli (Hortobágyi et al. 2026, effetti piccoli e senza indicazioni pratiche nuove per l'app).
+- Cache del service worker portata a `scheda-viva-v23`.
+- Nessuna modifica alla struttura dei dati salvati.
+
 ## 2026-12-14 — Aggiornamento scientifico settimanale
 
 - **Nuova fonte (Metodo):** Remmert, Pelland, Robinson, Hinson, Zourdos (2026), revisione sistematica con meta-regressioni sul volume per seduta: più serie nella stessa seduta danno più ipertrofia e forza, ma con rendimenti decrescenti; il vantaggio di ulteriori serie non si rileva più oltre circa 11 serie «frazionarie» per muscolo (ipertrofia) e circa 2 serie dirette (forza). Gli autori invitano a interpretare le soglie con cautela. DOI: [10.1007/s40279-026-02590-6](https://doi.org/10.1007/s40279-026-02590-6)
