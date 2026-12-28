@@ -1,5 +1,15 @@
 # Registro delle modifiche
 
+## 2026-12-28 — Aggiornamento scientifico settimanale
+
+- **Nuova fonte (Metodo):** Benali, Biersteker, van den Helder et al. (2026), studio randomizzato su 295 anziani fragili (età media 74 anni, 12 settimane, 2 sedute a settimana con supervisione, serie fino al cedimento): carichi dal 20% all'80% del massimale hanno migliorato forza e funzione senza un'intensità ottimale; gli autori concludono che conta lo sforzo più del carico. DOI: [10.1002/jcsm.70445](https://doi.org/10.1002/jcsm.70445)
+- **Nuovo consiglio del giorno (TIPS):** «Anche leggero funziona, se è impegnativo» — chi non può o non vuole usare carichi alti può usare pesi leggeri con più ripetizioni, purché la serie arrivi vicino al limite; per il massimale restano utili le serie pesanti (coerente con Hammert et al. 2026).
+- **Nuova fonte (Metodo):** Sato, Yoshida, Murakami, Kasahara, Nosaka, Nakamura (2026), studio randomizzato su 24 giovani non allenati (5 settimane di eccentriche dei flessori del gomito a muscolo lungo): 50° di movimento hanno dato aumenti di forza e spessore muscolare circa doppi rispetto a 25°. Campione piccolo. DOI: [10.1519/JSC.0000000000005783](https://doi.org/10.1519/JSC.0000000000005783)
+- **Consiglio ritoccato:** «Se accorci, tieni il fondo» ora aggiunge di non accorciare il movimento più del necessario (basato su Sato et al. 2026).
+- Valutati e non adottati questa settimana: validità delle scale di sforzo percepito contro la velocità (Martínez-Cava et al. 2026, errore individuale ampio, da riconsiderare se confermato), confronto 10 contro 20 ripetizioni in gemelli (Gavanda et al. 2026, 7 coppie, stime imprecise), meta-analisi «weekend warrior» contro attività regolare (Lu et al. 2026, certezza molto bassa).
+- Cache del service worker portata a `scheda-viva-v24`.
+- Nessuna modifica alla struttura dei dati salvati.
+
 ## 2026-12-21 — Aggiornamento scientifico settimanale
 
 - **Nuova fonte (Metodo):** Hammert, Yamada, Sallberg et al. (2026), studio randomizzato su 201 adulti non allenati (6 settimane di curl a un braccio fino al cedimento, 3 volte a settimana): con 8–12 ripetizioni il massimale è salito più che con 20–30 ripetizioni e più che con un solo test massimale; nessuna differenza su forza isometrica e presa. Gli autori concludono che la forza è specifica per carico e gesto e richiede esposizioni ripetute a carichi alti. Conferma le ripetizioni basse per l'obiettivo forza e i giorni pesanti della lente ondulata. DOI: [10.1249/MSS.0000000000004232](https://doi.org/10.1249/MSS.0000000000004232)
